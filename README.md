@@ -1,19 +1,14 @@
 # Customer Churn Prediction API
 
-## Overview
+An end-to-end Machine Learning project that predicts customer churn using classical ML algorithms and serves predictions through a FastAPI REST API.
 
-An end-to-end machine learning project for predicting customer churn using classical machine learning algorithms.
+## Live Demo
 
-The project includes:
+API:
+https://customer-churn-prediction-api.onrender.com
 
-* Data preprocessing
-* Model training
-* Model evaluation
-* Model persistence
-* FastAPI inference service
-* Docker containerization
-
----
+Docs:
+https://customer-churn-prediction-api-pty6.onrender.com/docs
 
 ## Tech Stack
 
@@ -26,82 +21,46 @@ The project includes:
 * Docker
 * Git/GitHub
 
----
-
-## Project Structure
-
-customer-churn-prediction/
-
-├── app.py
-
-├── train.py
-
-├── requirements.txt
-
-├── Dockerfile
-
-├── README.md
-
-├── models/
-
-└── data/
-
----
-
 ## Features
 
-### Data Processing
-
-* Missing value handling
-* Label Encoding
-* Train/Test Split
-
-### Machine Learning Models
-
+* Data preprocessing
+* Label encoding
+* Train/Test split
 * Logistic Regression
 * Decision Tree
 * Random Forest
+* Model evaluation
+* FastAPI deployment
+* Docker containerization
 
-### Evaluation Metrics
+## Project Structure
 
-* Accuracy Score
-* Confusion Matrix
-* Classification Report
+```text
+customer-churn-prediction/
 
-### Deployment
-
-* FastAPI REST API
-* Dockerized Service
-
----
+├── app.py
+├── train.py
+├── requirements.txt
+├── Dockerfile
+├── models/
+└── data/
+```
 
 ## Run Locally
 
-Install dependencies:
-
+```bash
 pip install -r requirements.txt
-
-Train model:
 
 python train.py
 
-Run API:
-
 uvicorn app:app --reload
+```
 
----
+Open:
 
-## Docker
-
-Build image:
-
-docker build -t churn-api .
-
-Run container:
-
-docker run -p 8000:8000 churn-api
-
----
+```text
+http://127.0.0.1:8000/docs
+```
 
 ## Author
 
